@@ -10,8 +10,8 @@ public class DBConnection {
         try {
             if (conn == null || conn.isClosed()) {
                 String url = "jdbc:mysql://localhost:3306/studentPortal";
-                String user = "root"; 
-                String pass = "db25ms20#86"; 
+                String user = "YOUR_SQL_WORKBENCH_USERNAME"; 
+                String pass = "YOUR_SQL_WORKBENCH_PASSWORD"; 
                 Class.forName("com.mysql.cj.jdbc.Driver");
                 conn = DriverManager.getConnection(url, user, pass);
             }
@@ -21,3 +21,4 @@ public class DBConnection {
         return conn;
     }
 }
+
